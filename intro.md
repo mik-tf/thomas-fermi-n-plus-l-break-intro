@@ -1,7 +1,7 @@
 ---
 title: 'How big must an atom be before its filling rule breaks? `\\[1.2ex]\large\itshape`{=latex} Introductory text to Where the $n+l$ rule breaks in the Thomas-Fermi atom: certified zero-energy thresholds, Madelung order through $n+l=10$, and the first overlap at $n+l=11$'
 author: "Michaël Perreault"
-date: "2026-11-26"
+date: "2026-11-29"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -12,6 +12,8 @@ header_title: "How big must an atom be before its filling rule breaks?"
 ---
 
 DOI of this text: [doi:10.5281/zenodo.24577158](https://doi.org/10.5281/zenodo.24577158)
+
+**Correction (v1.0.3).** Three percentages were given in the wrong unit: the margins of $0.4$ and $0.8$ percent and the Figure 3 caption are in the strength of the pull (the coupling), not in the size of the atom, and the text now says so. The $7p$ subshell is predicted, not observed. No result changes.
 
 This is an introductory text to the research paper *Where the $n+l$ rule breaks in the Thomas-Fermi atom: certified zero-energy thresholds, Madelung order through $n+l=10$, and the first overlap at $n+l=11$* [[Per26]](https://doi.org/10.5281/zenodo.24542256), by the same author. The paper has the proofs and the full computations. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are proved, which are certified by computer with error bars, and which are only computed.
 
@@ -30,7 +32,7 @@ The rule works for almost every known element. But it is not a law of nature. It
 
 The **Thomas-Fermi** model is the classical statistical picture of the electrons of a heavy atom: the electrons form a cloud around the nucleus, and each electron feels the nucleus and the cloud together. It is the leading-order picture of a very large atom, and a recent theorem of Bjerg, Fournais, Hearnshaw and Solovej [[BFHS25]](https://arxiv.org/abs/2506.14227) shows that for large enough atoms it does not agree with the Madelung rule. Their result is about the limit of infinitely large atoms. It shows that the rule must fail somewhere. It does not say for which atoms, for which levels, or by how much.
 
-In this model, the cloud has a special property: the energy at which electrons are just free is zero. So a level that reaches **zero energy** as the atom grows is a level that is just about to start to fill. For each level $(n, l)$ there is a size of atom, a **threshold**, at which the level reaches zero energy. Two earlier papers of the same author [[Per26a]](https://doi.org/10.5281/zenodo.24522163) and [[Per26b]](https://doi.org/10.5281/zenodo.24533673) studied a simpler model in which all levels of a group with the same $N$ have exactly the same threshold, and showed how a small change splits each group with the smaller $n$ first. That says what happens inside a group. It says nothing about what happens between groups, and it needs the groups to stay apart. This paper asks whether they do.
+In this model, the cloud has a special property: the energy at which electrons are just free is zero. So a level that reaches **zero energy** as the atom grows is a level that is just about to start to fill. For each level $(n, l)$ there is a size of atom, a **threshold**, at which the level reaches zero energy. The paper measures each threshold by the strength of the pull of the nucleus (the coupling), which grows more slowly than the size of the atom, as $Z^{2/3}$. Two earlier papers of the same author [[Per26a]](https://doi.org/10.5281/zenodo.24522163) and [[Per26b]](https://doi.org/10.5281/zenodo.24533673) studied a simpler model in which all levels of a group with the same $N$ have exactly the same threshold, and showed how a small change splits each group with the smaller $n$ first. That says what happens inside a group. It says nothing about what happens between groups, and it needs the groups to stay apart. This paper asks whether they do.
 
 ![When each level starts to fill in the model. Each row is one group $N = n + l$, and each dot is one level, coloured by its shape letter. The horizontal position is the size of the atom, $Z$, at which the level reaches zero energy. The rows march to the right, and for the large rows they begin to run into each other.](figures/intro_fig1_thresholds.png){width=88%}
 
@@ -46,7 +48,7 @@ The second result, Theorem B, is that the first break of the rule is one single 
 
 ![The first break. Top: the order of the rule for the last levels of row 11 and the first of row 12. Bottom: the sizes at which these levels start to fill in the model. The level $7h$ comes before $11s$.](figures/intro_fig2_break.png){width=88%}
 
-Three more statements are proved with it. No row up to $N = 10$ reaches into the next. The row $N = 10$ against the row $N = 11$ is the tightest of them, with a margin of about $0.4$ percent. And the swap of $7h$ and $11s$ is the **only** one among all levels below $8g$. So below that point the rule holds in full, with that one exception, and the first break is exactly this pair. The margin of the swap itself is small, $0.8$ percent in the threshold.
+Three more statements are proved with it. No row up to $N = 10$ reaches into the next. The row $N = 10$ against the row $N = 11$ is the tightest of them, with a margin of about $0.4$ percent in the strength of the pull, which is about $0.7$ percent in the size of the atom. And the swap of $7h$ and $11s$ is the **only** one among all levels below $8g$. So below that point the rule holds in full, with that one exception, and the first break is exactly this pair. The margin of the swap itself is small: $0.8$ percent in the strength of the pull, which is about $1.2$ percent in the size of the atom.
 
 # Beyond the first break
 
@@ -54,7 +56,7 @@ After the first break, the paper does not claim proofs but numbers. These are **
 
 A table of the thresholds of 240 levels, all of those with $N \le 30$, shows that the rows overlap for every $N$ from $11$ to $29$: some level of row $N + 1$ lies below the top of row $N$. The overlap grows slowly with $N$.
 
-![The room between the top of row $N$ and the bottom of row $N+1$, in percent of the threshold, for $N = 3$ to $29$ (the first two rows have even more room and are left out). It is positive and shrinking until $N = 10$ (proved), and negative from $N = 11$ (computed).](figures/intro_fig3_gap.png){width=88%}
+![The room between the top of row $N$ and the bottom of row $N+1$, in percent of the strength of the pull (the coupling), for $N = 3$ to $29$ (the first two rows have even more room and are left out). It is positive and shrinking until $N = 10$ (proved), and negative from $N = 11$ (computed).](figures/intro_fig3_gap.png){width=88%}
 
 A second piece, a semiclassical argument, explains why the first overlap is at $N = 11$ and not earlier or later. In it, the room between rows shrinks like one over $N$, while the spread of the levels inside a row tends to a fixed fraction, about a quarter. The two curves cross a little below $N = 11$. The paper says plainly that this is a derivation at the level of physics, **not a theorem**. It matches the table, though: the predicted value for the size of $11s$ is $312.0$, against the certified $312.8$.
 
@@ -70,7 +72,7 @@ The paper tests how fragile the orders are. These are numerical tests, in double
 
 So the paper does **not** claim that the certified margins are robust under such corrections. The answer, $N = 11$ and the pair $7h$, $11s$, is the answer for the pure Thomas-Fermi field, and for no other.
 
-The paper also compares the model with nature, as a sanity check. For 19 subshells whose first appearance in a real element is known, the model's sizes have a rank correlation of $0.9965$ with the real ones, and a median error of $13$ percent. This is **computed**, and the paper itself notes that simple counting does better. The point is only that the model is not nonsense, not that it predicts elements.
+The paper also compares the model with nature, as a sanity check. For 19 subshells whose first appearance in a real element is known or, for $7p$, predicted, the model's sizes have a rank correlation of $0.9965$ with the real ones, and a median error of $13$ percent. This is **computed**, and the paper itself notes that simple counting does better. The point is only that the model is not nonsense, not that it predicts elements.
 
 ![What is established for each row $N$. Proved: all levels in the Madelung order up to $N = 10$. Certified: the first break at $N = 11$ and $12$, the swap of $7h$ and $11s$. Computed: the overlaps from $N = 11$ to $N = 29$.](figures/intro_fig4_coverage.png){width=85%}
 
