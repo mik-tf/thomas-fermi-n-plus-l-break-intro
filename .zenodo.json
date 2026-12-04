@@ -9,7 +9,7 @@
       "affiliation": "Independent researcher"
     }
   ],
-  "description": "<p>A plain-language introduction to a research paper on where the n+l filling rule first breaks in the Thomas-Fermi atom. The paper has the proofs; this note has the idea, and it says what the paper does and does not claim.</p>",
+  "description": "<p>A plain-language introduction to a research paper on where the n+l filling rule first breaks in the Thomas-Fermi atom. The paper has the proofs; this note has the idea, and it says what the paper does and does not claim. This version is a correction: it states more carefully what the theorem for very large atoms says and what the paper shows, and no result changes.</p>",
   "keywords": [
     "Madelung rule",
     "Thomas-Fermi atom",
@@ -17,7 +17,7 @@
     "periodic table"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24542256",
