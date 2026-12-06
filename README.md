@@ -10,4 +10,4 @@ Source: [intro.md](intro.md). PDF: [how-big-must-an-atom-be-before-its-filling-r
 
 ## Cite as
 
-Perreault, M. How big must an atom be before its filling rule breaks? Introductory text to Where the $n+l$ rule breaks in the Thomas-Fermi atom: certified zero-energy thresholds, Madelung order through $n+l=10$, and the first overlap at $n+l=11$, version 1.0.4. https://github.com/mik-tf/thomas-fermi-n-plus-l-break-intro (DOI: [10.5281/zenodo.24577158](https://doi.org/10.5281/zenodo.24577158) (all versions; v1.0 is [10.5281/zenodo.24577159](https://doi.org/10.5281/zenodo.24577159))). See [CITATION.cff](CITATION.cff).
+Perreault, M. How big must an atom be before its filling rule breaks? Introductory text to Where the $n+l$ rule breaks in the Thomas-Fermi atom: certified zero-energy thresholds, Madelung order through $n+l=10$, and the first overlap at $n+l=11$, version 1.0.5. https://github.com/mik-tf/thomas-fermi-n-plus-l-break-intro (DOI: [10.5281/zenodo.24577158](https://doi.org/10.5281/zenodo.24577158) (all versions; v1.0 is [10.5281/zenodo.24577159](https://doi.org/10.5281/zenodo.24577159))). See [CITATION.cff](CITATION.cff).
