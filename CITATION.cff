@@ -8,8 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
 abstract: "This version follows a correction in the paper: it names the element the paper now uses for the 7p subshell, and no result changes."
-version: "1.0.5"
-date-released: "2026-12-06"
+version: "1.0.6"
+date-released: "2026-12-08"
 doi: "10.5281/zenodo.24577158"
 repository-code: "https://github.com/mik-tf/thomas-fermi-n-plus-l-break-intro"
 license: CC-BY-4.0

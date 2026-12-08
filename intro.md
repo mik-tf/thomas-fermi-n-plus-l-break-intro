@@ -2,7 +2,7 @@
 title: 'How big must an atom be before its filling rule breaks? `\\[1.2ex]\large\itshape`{=latex} Introductory text to Where the $n+l$ rule breaks in the Thomas-Fermi atom: certified zero-energy thresholds, Madelung order through $n+l=10$, and the first overlap at $n+l=11$'
 description: "An introduction, without needing equations, to the question of how large an atom must be, in the Thomas-Fermi model, before the Madelung filling rule first fails, and why the answer concerns a model and not real atoms. This version follows a correction in the paper: it names the element the paper now uses for the 7p subshell, and no result changes."
 author: "Michaël Perreault"
-date: "2026-12-06"
+date: "2026-12-08"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -10,6 +10,9 @@ footer: "© 2026 Michaël Perreault · CC BY 4.0"
 pageof: true
 date_footer: "YYYY-MM-DD"
 header_title: "How big must an atom be before its filling rule breaks?"
+header-includes:
+  - \usepackage{float}
+  - \floatplacement{figure}{H}
 ---
 
 DOI of this text: [doi:10.5281/zenodo.24577158](https://doi.org/10.5281/zenodo.24577158)
@@ -17,14 +20,6 @@ DOI of this text: [doi:10.5281/zenodo.24577158](https://doi.org/10.5281/zenodo.2
 This is an introductory text to the research paper *Where the $n+l$ rule breaks in the Thomas-Fermi atom: certified zero-energy thresholds, Madelung order through $n+l=10$, and the first overlap at $n+l=11$* [[Per26]](https://doi.org/10.5281/zenodo.24542256), by the same author. The paper has the proofs and the full computations. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are proved and which are only computed. The proofs use a computer, and the word certified marks its part: a certified number comes with a rigorous band of error, so a proof can rest on it.
 
 One caution comes first, because the paper itself puts it first. This is about a **model**, the pure Thomas-Fermi model, and not about real atoms. Here $Z$ is the atomic number: the charge of the nucleus, which in a neutral atom is also the number of electrons. When this note speaks of the size of an atom, it means this number, a count and not a width. An atom with $Z = 310$ is far beyond any atom that exists. The question is a mathematical one: inside this model, how large must an atom be before a famous rule stops working?
-
-# Correction (v1.0.5) {#correction}
-
-This version changes one statement of v1.0.4, to follow a correction in the paper. Version 1.0.4 said, in the note below and in the section on the comparison with nature, that the paper takes the $7p$ subshell at element 113, where the $n+l$ rule places it. That was so up to version 1.1.2 of the paper. From its version 1.1.3 the paper takes $7p$ at lawrencium (element 103), the first element whose ground state, as listed by NIST [[NIST]](https://physics.nist.gov/asd), holds a $7p$ electron, and it notes that the rank correlation and the median error it reports are the same for either choice. Also: the titles in the citation and archive records of this text now write n + l in plain text, without formula marks. No result of the paper changes.
-
-**Correction (v1.0.4).** Version 1.0.4 corrected six statements of v1.0.3. The theorem of Bjerg, Fournais, Hearnshaw and Solovej is about the limit of infinitely large atoms and shows that the rule must fail for some large atoms; v1.0.3 said the model disagrees with the rule "for large enough atoms", which is stronger. At the far end of the atom it is the unscreened share of the pull of the nucleus that falls like one over the distance cubed, not the cloud. With a long tail it is each shape letter, not each level, that has infinitely many levels below zero energy. The answer is shown for the pure Thomas-Fermi field only; "and for no other" went beyond the paper. The factor of Fermi and Amaldi scales the part of the field that comes from the electrons; it is not a correction "for the electrons repelling each other", which the model already has. Version 1.0.3 stated "The $7p$ subshell is predicted, not observed", which was too simple: the paper takes $7p$ at element 113, where the $n+l$ rule places it, while lawrencium (element 103) is already listed by NIST with one $7p$ electron in its ground state [[NIST]](https://physics.nist.gov/asd). Also: the first break is proved, like the order up to $N = 10$ (Figure 4 called it only certified), $Z$ is now defined as the atomic number, and the rule is said to work for most known elements, not almost every one. Smaller wording is tightened: two further statements are proved with the first break, not three, and the overlap is no longer said to grow slowly. No result of the paper changes.
-
-**Correction (v1.0.3).** Three percentages were given in the wrong unit: the margins of $0.4$ and $0.8$ percent and the Figure 3 caption are in the strength of the pull (the coupling), not in the size of the atom, and the text now says so. The $7p$ subshell is predicted, not observed. No result changes.
 
 # The rule, and a question it leaves open
 
@@ -41,9 +36,9 @@ The rule works for most known elements. But it is not a law of nature. It is a g
 
 The **Thomas-Fermi** model is the statistical picture of the electrons of a heavy atom: the electrons form a cloud around the nucleus, and each electron feels the nucleus and the cloud together. It is the leading-order picture of a very large atom. A recent theorem of Bjerg, Fournais, Hearnshaw and Solovej [[BFHS25]](https://arxiv.org/abs/2506.14227) is about the limit of infinitely large atoms. It shows that in this limit the electrons are not spread over the shape letters in the way the Madelung rule gives. So the rule must fail for some large atoms. The theorem does not say for which atoms, for which levels, or by how much.
 
-In this model, the cloud has a special property: the energy at which electrons are just free is zero. So a level that reaches **zero energy** as the atom grows is a level that is just about to start to fill. For each level $(n, l)$ there is a size of atom, a **threshold**, at which the level reaches zero energy. The paper measures each threshold by the strength of the pull of the nucleus (the coupling), which grows more slowly than the size of the atom, as $Z^{2/3}$. Two earlier papers of the same author [[Per26a]](https://doi.org/10.5281/zenodo.24522163) and [[Per26b]](https://doi.org/10.5281/zenodo.24533673) studied a simpler model in which all levels of a group with the same $N$ have exactly the same threshold, and showed how a small change splits each group with the smaller $n$ first. That says what happens inside a group. It says nothing about what happens between groups, and it needs the groups to stay apart. This paper asks whether they do.
-
 ![When each level starts to fill in the model. Each row is one group $N = n + l$, and each dot is one level, coloured by its shape letter. The horizontal position is the size of the atom, $Z$, at which the level reaches zero energy. The rows march to the right, and for the large rows they begin to run into each other.](figures/intro_fig1_thresholds.png){width=88%}
+
+In this model, the cloud has a special property: the energy at which electrons are just free is zero. So a level that reaches **zero energy** as the atom grows is a level that is just about to start to fill. For each level $(n, l)$ there is a size of atom, a **threshold**, at which the level reaches zero energy. The paper measures each threshold by the strength of the pull of the nucleus (the coupling), which grows more slowly than the size of the atom, as $Z^{2/3}$. Two earlier papers of the same author [[Per26a]](https://doi.org/10.5281/zenodo.24522163) and [[Per26b]](https://doi.org/10.5281/zenodo.24533673) studied a simpler model in which all levels of a group with the same $N$ have exactly the same threshold, and showed how a small change splits each group with the smaller $n$ first. That says what happens inside a group. It says nothing about what happens between groups, and it needs the groups to stay apart. This paper asks whether they do.
 
 # What is proved: the order holds up to $N = 10$
 
@@ -81,9 +76,9 @@ The paper tests how fragile the orders are. These are numerical tests, in double
 
 So the paper does **not** claim that the certified margins are robust under such corrections. The answer, $N = 11$ and the pair $7h$, $11s$, is shown for the pure Thomas-Fermi field only.
 
-The paper also compares the model with nature, as a sanity check. For 19 subshells, each taken at the element the paper lists for its first appearance, the model's sizes have a rank correlation of $0.9965$ with the real ones, and a median error of $13$ percent. For $7p$ the paper, from its version 1.1.3, uses lawrencium (element 103), whose ground state, as listed by NIST [[NIST]](https://physics.nist.gov/asd), already holds one $7p$ electron. Earlier versions of the paper used element 113, where the $n+l$ rule places the subshell; the two numbers above are the same for either choice. This is **computed**, and the paper itself notes that simple counting does better. The point is only that the model is not nonsense, not that it predicts elements.
-
 ![What is established for each row $N$. Proved, with certified computer bounds: all levels in the Madelung order up to $N = 10$, and the first break at $N = 11$ and $12$, the swap of $7h$ and $11s$. Computed: the overlaps from $N = 11$ to $N = 29$.](figures/intro_fig4_coverage.png){width=85%}
+
+The paper also compares the model with nature, as a sanity check. For 19 subshells, each taken at the element the paper lists for its first appearance, the model's sizes have a rank correlation of $0.9965$ with the real ones, and a median error of $13$ percent. For $7p$ the paper, from its version 1.1.3, uses lawrencium (element 103), whose ground state, as listed by NIST [[NIST]](https://physics.nist.gov/asd), already holds one $7p$ electron. Earlier versions of the paper used element 113, where the $n+l$ rule places the subshell; the two numbers above are the same for either choice. This is **computed**, and the paper itself notes that simple counting does better. The point is only that the model is not nonsense, not that it predicts elements.
 
 # What was checked and how
 
@@ -130,3 +125,11 @@ DOI: [doi:10.5281/zenodo.24542256](https://doi.org/10.5281/zenodo.24542256)
 [Per26a] M. Perreault, *The Demkov-Ostrovsky Madelung model as the circle-invariant conformal Laplacian of the round 4-sphere*, 2026, Zenodo. [doi:10.5281/zenodo.24522163](https://doi.org/10.5281/zenodo.24522163).
 
 [Per26b] M. Perreault, *A first-order Madelung tie-break on the round four-sphere: Kelvin parity, convex order and the Thomas-Fermi field*, 2026, Zenodo. [doi:10.5281/zenodo.24533673](https://doi.org/10.5281/zenodo.24533673).
+
+# Correction (v1.0.5) {#correction}
+
+This version changes one statement of v1.0.4, to follow a correction in the paper. Version 1.0.4 said, in the note below and in the section on the comparison with nature, that the paper takes the $7p$ subshell at element 113, where the $n+l$ rule places it. That was so up to version 1.1.2 of the paper. From its version 1.1.3 the paper takes $7p$ at lawrencium (element 103), the first element whose ground state, as listed by NIST [[NIST]](https://physics.nist.gov/asd), holds a $7p$ electron, and it notes that the rank correlation and the median error it reports are the same for either choice. Also: the titles in the citation and archive records of this text now write n + l in plain text, without formula marks. No result of the paper changes.
+
+**Correction (v1.0.4).** Version 1.0.4 corrected six statements of v1.0.3. The theorem of Bjerg, Fournais, Hearnshaw and Solovej is about the limit of infinitely large atoms and shows that the rule must fail for some large atoms; v1.0.3 said the model disagrees with the rule "for large enough atoms", which is stronger. At the far end of the atom it is the unscreened share of the pull of the nucleus that falls like one over the distance cubed, not the cloud. With a long tail it is each shape letter, not each level, that has infinitely many levels below zero energy. The answer is shown for the pure Thomas-Fermi field only; "and for no other" went beyond the paper. The factor of Fermi and Amaldi scales the part of the field that comes from the electrons; it is not a correction "for the electrons repelling each other", which the model already has. Version 1.0.3 stated "The $7p$ subshell is predicted, not observed", which was too simple: the paper takes $7p$ at element 113, where the $n+l$ rule places it, while lawrencium (element 103) is already listed by NIST with one $7p$ electron in its ground state [[NIST]](https://physics.nist.gov/asd). Also: the first break is proved, like the order up to $N = 10$ (Figure 4 called it only certified), $Z$ is now defined as the atomic number, and the rule is said to work for most known elements, not almost every one. Smaller wording is tightened: two further statements are proved with the first break, not three, and the overlap is no longer said to grow slowly. No result of the paper changes.
+
+**Correction (v1.0.3).** Three percentages were given in the wrong unit: the margins of $0.4$ and $0.8$ percent and the Figure 3 caption are in the strength of the pull (the coupling), not in the size of the atom, and the text now says so. The $7p$ subshell is predicted, not observed. No result changes.
